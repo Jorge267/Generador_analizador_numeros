@@ -1,0 +1,5 @@
+# VS Code
+.vscode/
+
+# Archivos de texto
+*.txt
